@@ -2,7 +2,7 @@ For Annetta Pedretti
 
 Princelet Editions  
 
-pe 1  *Self Reference on the Isle of Wight* 
+pe 1 *Self Reference on the Isle of Wight* 
 pe 2  
 pe 3  *Language and Self Reference* 
 pe 4 
