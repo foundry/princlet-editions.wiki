@@ -34,6 +34,7 @@ Cybernetic Notes in Hand
 Vol 2 No. 1  
 11 loose copies
 
+![](https://drive.google.com/drive/u/0/folders/1mgOPkRlpr_gdtGB8qh8rSL6J5SqgtWWl)
 
 
 
