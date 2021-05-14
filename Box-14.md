@@ -23,25 +23,33 @@ pe 10 Technology Changes
 3 copies  
 
 pe 6 Levels and Boundaries  
-4 copies
-
+4 copies  
+  
 pe 14 Stevens and Bohr / Edwin Schlossberg
 3 x 15 copies plastic-wrapped
-~ 9 loose copies
+~ 9 loose copies  
 
-
+  
 Cybernetic Notes in Hand  
 Vol 2 No. 1  
 11 loose copies
 
 
+
+
 # One-offs   
-*How I Learn What I Learn*  
-*Technology Changes* Living Books authors copy (for indexing)  
+*How I Learn What I Learn*    
+
+*Technology Changes* Living Books 
+authors copy (for indexing) 1 of 2 copies   
+
 *Conference book of the 1984 conference of the American Society of Cybernetics*  
 Autonomy, Intervention and Dependence  
 Uncut  
 
+*Landscapes in the relativisation of the book*  
+Volume 2  
+monday blue
  
 
 
