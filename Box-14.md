@@ -30,11 +30,17 @@ pe 14 Stevens and Bohr / Edwin Schlossberg
 ~ 9 loose copies
 
 
+Cybernetic Notes in Hand  
+Vol 2 No. 1  
+11 loose copies
 
 
-One-offs
-How I Learn What I Learn
-Technology Changes Living Books authors copy (for indexing) 
+# One-offs   
+*How I Learn What I Learn*  
+*Technology Changes* Living Books authors copy (for indexing)  
+*Conference book of the 1984 conference of the American Society of Cybernetics*  
+Autonomy, Intervention and Dependence  
+Uncut  
 
  
 
