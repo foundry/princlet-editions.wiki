@@ -1,16 +1,16 @@
 *Edwin Schlossberg, Einstein and Beckett*  
-9 10-book packs, plastic wrapped 
+9 10-book packs, plastic wrapped   
 ~ 10 loose copies 
 
 *Problems of Actors and Actions*  
-Volume 2 Conference book
-produced during the conference april 5-7 1983
-3 copies
+Volume 2 Conference book  
+produced during the conference april 5-7 1983  
+3 copies  
 
-*pe 7 Problems of Actors and Actions Volume 1*  
-written and produced during the conference
-amsterdam, april 5-7 1983
-About ten copies in various bound and unbound states
+*pe 7 Problems of Actors and Actions Volume 1*    
+written and produced during the conference  
+amsterdam, april 5-7 1983  
+About ten copies in various bound and unbound states  
 
 
 pe 8 Actors and Actions 2  
@@ -25,14 +25,14 @@ pe 10 Technology Changes
 pe 6 Levels and Boundaries  
 4 copies  
   
-pe 14 Stevens and Bohr / Edwin Schlossberg
-3 x 15 copies plastic-wrapped
-~ 9 loose copies  
+pe 14 Stevens and Bohr / Edwin Schlossberg  
+3 x 15 copies plastic-wrapped  
+~ 9 loose copies   
 
   
 Cybernetic Notes in Hand  
-Vol 2 No. 1  
-11 loose copies
+Vol 2 No. 1   
+11 loose copies  
 
 ![](https://live.staticflickr.com/65535/51185555727_5bee70f8d3_k.jpg)
 
@@ -50,7 +50,7 @@ Uncut
 
 *Landscapes in the relativisation of the book*  
 Volume 2  
-monday blue
+monday blue   
  
 
 
