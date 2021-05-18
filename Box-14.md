@@ -1,13 +1,13 @@
-Edwin Schlossberg, Einstein and Beckett  
+*Edwin Schlossberg, Einstein and Beckett*  
 9 10-book packs, plastic wrapped 
 ~ 10 loose copies 
 
-Problems of Actors and Actions
+*Problems of Actors and Actions*  
 Volume 2 Conference book
 produced during the conference april 5-7 1983
 3 copies
 
-pe 7 Problems of Actors and Actions Volume 1
+*pe 7 Problems of Actors and Actions Volume 1*  
 written and produced during the conference
 amsterdam, april 5-7 1983
 About ten copies in various bound and unbound states
